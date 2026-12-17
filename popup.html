@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SearchBastion Inspector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="sb-head">
+    <div class="sb-brand">
+      <span class="sb-dot"></span>
+      <strong>SearchBastion</strong>
+      <span class="sb-tag">GEO &amp; SEO</span>
+    </div>
+    <span id="sb-status" class="sb-pill">Scanning...</span>
+  </header>
+
+  <main id="sb-main" class="sb-body">
+    <div class="sb-card">
+      <div class="sb-label">Title <span id="sb-title-len" class="sb-muted"></span></div>
+      <div id="sb-title" class="sb-val">—</div>
+      <div class="sb-label mt-8">Meta Description <span id="sb-desc-len" class="sb-muted"></span></div>
+      <div id="sb-desc" class="sb-val sb-small">—</div>
+    </div>
+
+    <div class="sb-grid">
+      <div class="sb-stat">
+        <span class="sb-label">Canonical</span>
+        <strong id="sb-canonical">—</strong>
+      </div>
+      <div class="sb-stat">
+        <span class="sb-label">Robots</span>
+        <strong id="sb-robots">—</strong>
+      </div>
+      <div class="sb-stat">
+        <span class="sb-label">H1 / H2</span>
+        <strong id="sb-headings">0 / 0</strong>
+      </div>
+      <div class="sb-stat">
+        <span class="sb-label">JSON-LD</span>
+        <strong id="sb-schema">—</strong>
+      </div>
+    </div>
+
+    <div class="sb-card">
+      <div class="sb-label">Detected Tracking &amp; Analytics Tags</div>
+      <div id="sb-tags" class="sb-chips">—</div>
+    </div>
+
+    <div class="sb-actions">
+      <a id="sb-deep-link" href="https://searchbastion.com/tools/quick-inspect" target="_blank" rel="noopener noreferrer" class="sb-btn sb-btn--primary">
+        Deep GEO Inspect &amp; Watchlist on SearchBastion
+      </a>
+    </div>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
