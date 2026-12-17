@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "SearchBastion Quick SEO & GEO Inspector",
+  "version": "1.0.0",
+  "description": "Instant on-page SEO, JSON-LD Schema, Headings, Analytics tags & 1-click GEO inspection on SearchBastion.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Inspect with SearchBastion",
+    "default_popup": "popup.html"
+  }
+}
